@@ -73,14 +73,6 @@ Each image represents one matching pair in the game.
 - Card-flip animations
 - Additional themes
 
-## Screenshots
-
-Add screenshots or GIFs here:
-
-```text
-screenshots/gameplay.png
-```
-
 ## Copyright & Attribution
 
 This project uses Minecraft item textures for educational and non-commercial purposes.
